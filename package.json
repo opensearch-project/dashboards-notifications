@@ -28,6 +28,7 @@
     "jest-dom": "^4.0.0"
   },
   "resolutions": {
+    "cross-spawn": "7.1.0",
     "async": "^3.2.3",
     "minimist": "^1.2.6",
     "tough-cookie": "^4.1.3",
