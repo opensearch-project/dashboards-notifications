@@ -1,6 +1,6 @@
 {
   "name": "notifications-dashboards",
-  "version": "2.19.7.0",
+  "version": "2.19.9.0",
   "description": "OpenSearch Dashboards Notifications Plugin",
   "license": "Apache-2.0",
   "main": "index.ts",
@@ -34,6 +34,6 @@
     "tough-cookie": "^4.1.3",
     "@cypress/request": "^3.0.0",
     "form-data": "4.0.6",
-    "qs": "^6.14.1"
+    "qs": "^6.16.0"
   }
 }
